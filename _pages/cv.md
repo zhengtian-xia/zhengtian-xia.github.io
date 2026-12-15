@@ -10,55 +10,51 @@ redirect_from:
 {% include base_path %}
 
 Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+------
+- **Doctoral studies in International Management (Dr. rer. pol.)**, ESCP Business School, Berlin, since 2023<br>
+  Dissertation (working title): *Artificial Intelligence and International Business: CEO Characteristics, AI Orientation, and Firm Internationalization*<br>
+  Supervisor: Prof. Dr. Stefan Schmid
+- **M.Sc. in Management** (joint degree), Ludwig-Maximilians-Universität München and emlyon business school, 2012–2015
+- **B.A. in English and German Studies**, Nanjing Normal University, 2007–2012
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+Academic positions
+------
+- **Research Associate (Doctoral Researcher)**, Chair of International Management and Strategic Management, ESCP Business School, Berlin, since Dec 2022
+- **Lecturer**, Xianda College, Shanghai International Studies University, 2020–2022
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Research
+------
+See [Research](/research/) and [Talks](/talks/).
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
 Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+------
+See [Teaching](/teaching/).
+
+Professional experience
+------
+See [Professional experience](/experience/).
+
+Awards and scholarships
+------
+- e-fellows.net Scholarship, Germany, 2024–2026
+- "Excellent New Faculty" Award, Shanghai Municipal New Faculty Development Program, 2021
+- Erasmus Mobility Grant, Ludwig-Maximilians-Universität München, 2013–2014
+- Merit Scholarship, emlyon business school, 2012
+
+Academic service
+------
+- Reviewer, *Management International Review*, since 2026
+- Organizational support, 5th ENGlo Conference, Berlin, 2026
+- Seminar organization, International Management Seminars, ESCP Business School, Berlin, 2024 and 2025
+- Admission interviewer, ESCP Business School, since 2023
+
+Memberships
+------
+- Academy of International Business (AIB), since 2026
+- European International Business Academy (EIBA), since 2025
+- Gesellschaft Chinesischer Wirtschaftswissenschaftler in der BRD (Chinese Economic Association), since 2024
+
+Skills and languages
+------
+- Languages: Chinese (native), English (C2), German (C1)
+- Methods: panel-data analysis, systematic literature reviews; Stata
