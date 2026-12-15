@@ -1,19 +1,30 @@
 ---
 permalink: /experience/
-title: "Professional experience"
+title: "Experience"
 author_profile: true
 ---
 
-Before starting my doctorate, I worked in Shanghai for several years. This experience gives me first-hand knowledge of how German firms enter and manage the Chinese market, and of the data and decisions behind international expansion.
-
-Country Manager, Dr. Wolff Group, Shanghai (2018–2020)
+Academic positions
 ------
-Led commercial operations for the German headquarters in China, including distributor channels, import compliance and trade promotion, and managed the market entry into Mongolia. This experience later became an ESCP teaching case (*Dr. Wolff: Ein deutscher Mittelständler in China*, ESCP Working Paper No. 74).
 
-Account Manager, Mintel Information Consulting, Shanghai (2016–2018)
-------
-Delivered market intelligence analytics to clients and ran client workshops on quantitative research databases.
+**Research Associate (Doctoral Researcher)**<br>
+ESCP Business School, Berlin · since Dec 2022<br>
+Chair of International Management and Strategic Management (Prof. Dr. Stefan Schmid). Research on artificial intelligence and international business; teaching and academic service.
 
-Internships (2013–2015)
+**Lecturer**<br>
+Xianda College, Shanghai International Studies University · 2020–2022<br>
+Undergraduate teaching in business German and international business.
+
+Industry experience
 ------
-Bosch GmbH (Stuttgart) · Allianz SE (Munich) · Amaris (Shanghai)
+
+**Country Manager**<br>
+Dr. Wolff Group, Shanghai · 2018–2020<br>
+Market development in China and market entry into Mongolia for a German family-owned consumer goods company.
+
+**Account Manager**<br>
+Mintel Information Consulting, Shanghai · 2016–2018<br>
+Market intelligence and analytics for corporate clients.
+
+**Internships**<br>
+Robert Bosch GmbH (Stuttgart) · Allianz SE (Munich) · Amaris (Shanghai) · 2013–2015

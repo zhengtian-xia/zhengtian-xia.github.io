@@ -30,12 +30,13 @@ Teaching
 ------
 See [Teaching](/teaching/).
 
-Professional experience
+Industry experience
 ------
-See [Professional experience](/experience/).
+See [Experience](/experience/).
 
 Awards and scholarships
 ------
+- EIBA PhD stipend, sponsored by the Carlsberg Foundation (EIBA 2026, Aalborg), 2026
 - e-fellows.net Scholarship, Germany, 2024–2026
 - "Excellent New Faculty" Award, Shanghai Municipal New Faculty Development Program, 2021
 - Erasmus Mobility Grant, Ludwig-Maximilians-Universität München, 2013–2014
