@@ -11,7 +11,7 @@ Live site: https://zhengtian-xia.github.io
 | About (home) | `_pages/about.md` |
 | Research | `_pages/research.md` |
 | Teaching | `_pages/teaching.md` |
-| Talks | `_pages/talks.md` |
+| Presentations | `_pages/talks.md` |
 | Professional experience | `_pages/experience.md` |
 | CV | `_pages/cv.md` |
 | Impressum & Datenschutz | `_pages/impressum.md` |
