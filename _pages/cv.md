@@ -11,16 +11,18 @@ redirect_from:
 
 Education
 ------
-- **Doctoral studies in International Management (Dr. rer. pol.)**, ESCP Business School, Berlin, since 2023<br>
-  Dissertation (working title): *Artificial Intelligence and International Business: CEO Characteristics, AI Orientation, and Firm Internationalization*<br>
-  Supervisor: Prof. Dr. Stefan Schmid
-- **M.Sc. in Management** (joint degree), Ludwig-Maximilians-Universität München and emlyon business school, 2012–2015
-- **B.A. in English and German Studies**, Nanjing Normal University, 2007–2012
+- Doctoral studies in International Management (Dr. rer. pol.), since 2023<br>
+  **ESCP Business School**, Berlin · Supervisor: Prof. Dr. Stefan Schmid
+- M.Sc. in Management (joint degree), 2012–2015<br>
+  **Ludwig-Maximilians-Universität München (LMU)**<br>
+  **emlyon business school**, Lyon
+- B.A. in English and German Studies, 2007–2012<br>
+  **Nanjing Normal University**
 
 Academic positions
 ------
 - **Research Associate (Doctoral Researcher)**, Chair of International Management and Strategic Management, ESCP Business School, Berlin, since Dec 2022
-- **Lecturer**, Xianda College, Shanghai International Studies University, 2020–2022
+- **Lecturer**, Shanghai International Studies University Xianda College of Economics and Humanities, 2020–2022
 
 Research
 ------
