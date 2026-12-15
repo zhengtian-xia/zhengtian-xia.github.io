@@ -11,7 +11,7 @@ I am a doctoral researcher at the Chair of International Management and Strategi
 
 My research asks how artificial intelligence changes the way firms go international. I study how strongly firms prioritize AI, how top managers shape what AI does for international expansion, and which frictions of operating abroad AI can ease or merely shift. My empirical work uses large panel data on Chinese listed firms; my conceptual work builds on a systematic review of the international business literature.
 
-Before my doctorate, I worked in Shanghai in market intelligence and international sales, most recently as country manager for the German consumer-goods company Dr. Wolff Group, where I led market development in China and the entry into Mongolia. I then taught business German and international business at Shanghai International Studies University Xianda College of Economics and Humanities. This background shapes my research questions and my teaching, which connect international business theory with what managers actually decide.
+Before my doctorate, I worked in Shanghai in market intelligence and international sales, most recently as country manager for the German consumer-goods company Dr. Wolff Group, where I led market development in China and the entry into Mongolia. I then taught business German and international business at Shanghai International Studies University (Xianda College). This background shapes my research questions and my teaching, which connect international business theory with what managers actually decide.
 
 Research interests
 ------

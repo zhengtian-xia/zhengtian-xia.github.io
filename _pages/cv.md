@@ -22,7 +22,7 @@ Education
 Academic positions
 ------
 - **Research Associate (Doctoral Researcher)**, Chair of International Management and Strategic Management, ESCP Business School, Berlin, since Dec 2022
-- **Lecturer**, Shanghai International Studies University Xianda College of Economics and Humanities, 2020–2022
+- **Lecturer**, Shanghai International Studies University (Xianda College), 2020–2022
 
 Research
 ------

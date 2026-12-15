@@ -13,7 +13,7 @@ ESCP Business School, Berlin (since 2022)
 - Hidden Champions and the German Mittelstand (Executive Education)
 - Supervision of undergraduate theses (since 2023)
 
-Shanghai International Studies University Xianda College of Economics and Humanities, Shanghai (2020–2022)
+Shanghai International Studies University (Xianda College), Shanghai (2020–2022)
 ------
 Lecturer
 
