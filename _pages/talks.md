@@ -1,10 +1,12 @@
 ---
-permalink: /talks/
-title: "Talks"
+permalink: /presentations/
+title: "Presentations"
+redirect_from:
+  - /talks/
 author_profile: true
 ---
 
-Conference presentations
+Conference presentations and invited talks
 ------
 
 - **Dec 2026** · "Firm AI Orientation and Internationalization: The Moderating Roles of CEO Technology Orientation and International Experience." EIBA Annual Conference, Aalborg, Denmark.
@@ -13,6 +15,7 @@ Conference presentations
 - **Jun 2026** · "AI Orientation and Firm Internationalization: The Moderating Roles of CEO International Experience and CEO Technology Orientation." AIB Annual Meeting, Manchester, UK.
 - **Dec 2025** · "AI and International Management: A Literature Review." EIBA Annual Conference, Athens, Greece.
 - **Nov 2025** · "CEO Internationalization, AI Literacy, and Internationalization Speed." 4th Research Day on Globalisation, Vlerick Business School, Brussels, Belgium.
+- **Jun 2025** · "AI in the Boardroom: Cultural, Ethical, and Sustainability Research Issues." AgentCon 2025, CODE University of Applied Sciences, Berlin. *Invited speaker.*
 - **Nov 2024** · "AI and International Business." 3rd Research Day on Globalisation, ESCP Business School, Paris, France.
 
 Doctoral colloquia and workshops
@@ -24,8 +27,3 @@ Doctoral colloquia and workshops
 - **Jul 2025** · "CEO AI Literacy and Internationalization Speed." Joint Doctoral Colloquium, TU Dresden / Zittau.
 - **Feb 2025** · "Systematic Literature Review of AI and IB." Bilateral Doctoral Colloquium (ESCP Berlin and University of Stuttgart), Berlin.
 - **Jul 2024** · "AI and International Management: A Literature Review." Joint Doctoral Colloquium, ESCP Business School, Berlin.
-
-Invited talks
-------
-
-- **Jun 2025** · "AI in the Boardroom: Cultural, Ethical, and Sustainability Research Issues." AgentCon 2025, CODE University of Applied Sciences, Berlin.

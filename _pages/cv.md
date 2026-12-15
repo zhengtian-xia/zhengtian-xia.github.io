@@ -24,7 +24,7 @@ Academic positions
 
 Research
 ------
-See [Research](/research/) and [Talks](/talks/).
+See [Research](/research/) and [Presentations](/presentations/).
 
 Teaching
 ------
