@@ -21,7 +21,7 @@ Conference presentations and invited talks
 Doctoral colloquia and workshops
 ------
 
-- **Jul 2026** · "AI Orientation and Firm Internationalization." Joint Doctoral Colloquium, Stuttgart.
+- **Jul 2026** · "AI Orientation and Firm Internationalization." Joint Doctoral Colloquium (ESCP Business School Berlin, University of Stuttgart, TU Dresden IHI Zittau and Vrije Universiteit Amsterdam), University of Stuttgart.
 - **Feb 2026** · "AI Orientation and Firm Internationalization." Bilateral Doctoral Colloquium (ESCP Berlin and University of Stuttgart), Stuttgart.
 - **Dec 2025** · "CEO Internationalization, AI Literacy, and Internationalization Speed." 14th EIBA/EIASM Danny Van Den Bulcke Doctoral Symposium, EIBA Annual Conference, Athens, Greece.
 - **Aug 2025** · "CEO Internationalization, AI Literacy, and Internationalization Speed." PhD Workshop, ESCP Business School, Berlin.

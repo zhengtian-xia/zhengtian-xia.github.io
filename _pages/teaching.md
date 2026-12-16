@@ -4,7 +4,7 @@ title: "Teaching"
 author_profile: true
 ---
 
-I teach international business and management as a field about decisions under uncertainty: why firms go abroad, where and how they enter foreign markets, and how they coordinate activities across borders. My courses link core theories to company cases, many of them from German and Chinese firms, including one I co-authored from my own industry experience, so that students practise applying concepts to concrete managerial problems. I want students to leave my courses able to weigh evidence, including data and AI-generated analysis, critically before they decide. Having taught in English, German and Chinese, from undergraduate to executive education, I design my classes for diverse and international groups. I am prepared to teach international business, international management, strategic management and cross-cultural management at bachelor's, master's and executive level.
+I teach international business as decision-making under uncertainty: why firms go abroad, how they enter foreign markets, and how they coordinate across borders. Students apply theory to company cases from German and Chinese firms, including two I co-authored, and learn to scrutinize data and AI-generated analysis before they decide. I have taught in English, German and Chinese from bachelor's to executive level, and I can teach international business, international management, strategic management and cross-cultural management.
 
 ESCP Business School, Berlin (since 2022)
 ------
@@ -29,7 +29,7 @@ Shanghai University of Finance and Economics, Shanghai (2021)
 Teaching cases
 ------
 - *Dr. Wolff: Ein deutscher Mittelständler in China* (2025), ESCP Working Paper No. 74, with Stefan Schmid
-- *Lufthansa: A Century of International Growth* (2024), ESCP Working Paper No. 72, with Stefan Schmid
+- *Lufthansa: A century of international growth* (2024), ESCP Working Paper No. 72, with Stefan Schmid
 
 Award
 ------

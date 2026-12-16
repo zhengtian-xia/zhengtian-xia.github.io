@@ -12,7 +12,7 @@ with Stefan Schmid<br>
 *Revise and resubmit (second round), Management International Review*
 
 **AI Orientation and Firm Internationalization: The Moderating Roles of CEO International Experience and CEO Technology Orientation**<br>
-with Stefan Schmid<br>
+with Stefan Schmid · *Job market paper*<br>
 Presented at the Academy of International Business (AIB) Annual Meeting 2026, Manchester, and the European International Business Academy (EIBA) Annual Conference 2026, Aalborg
 
 Work in progress

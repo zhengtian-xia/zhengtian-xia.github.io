@@ -11,7 +11,7 @@ redirect_from:
 
 Education
 ------
-- Doctoral studies in International Management (Dr. rer. pol.), since 2023<br>
+- Doctoral studies in International Management (Dr. rer. pol.), since 2023, expected completion 2027<br>
   **ESCP Business School**, Berlin · Supervisor: Prof. Dr. Stefan Schmid
 - M.Sc. in Management (joint degree), 2012–2015<br>
   **Ludwig-Maximilians-Universität München (LMU)**<br>
@@ -30,7 +30,7 @@ See [Research](/research/) and [Presentations](/presentations/).
 
 Teaching
 ------
-See [Teaching](/teaching/).
+Courses at ESCP Business School, Shanghai International Studies University (Xianda College) and Shanghai University of Finance and Economics; see [Teaching](/teaching/).
 
 Industry experience
 ------
