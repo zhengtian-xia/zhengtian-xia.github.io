@@ -84,3 +84,8 @@ $btn.on('click', function () {
 });
 
 updateNav();
+
+// Re-measure once web fonts have loaded (custom fonts are wider than fallbacks)
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(function () { updateNav(); });
+}
