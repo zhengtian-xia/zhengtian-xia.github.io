@@ -1,24 +1,30 @@
 ---
 permalink: /
 title: "About"
+hide_title: true
+hide_avatar: true
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a doctoral researcher at the Chair of International Management and Strategic Management of [ESCP Business School](https://escp.eu/) in Berlin, where I work with Prof. Dr. Stefan Schmid.
+<div class="home-hero">
+  <img class="home-hero__photo" src="{{ '/images/portrait.jpg' | relative_url }}" alt="Portrait of Zhengtian Xia" width="640" height="800" fetchpriority="high">
+  <div class="home-hero__text">
+    <p class="home-hero__kicker">International business · Strategy · Artificial intelligence</p>
+    <p>I am a PhD candidate at <a href="https://escp.eu/">ESCP Business School</a> in Berlin, working with Prof. Dr. Stefan Schmid.</p>
+    <p>My research asks how artificial intelligence shapes the way firms internationalize: where they go, how fast they expand, and when they stay or leave. I am particularly interested in the executives who make these decisions and in multinationals from emerging markets, with a focus on China.</p>
+  </div>
+</div>
 
-I study how artificial intelligence reshapes firm internationalization. Using panel data on Chinese listed firms, I examine how firms' AI orientation, conditioned by CEO characteristics, relates to the scope and speed of their foreign expansion and to their entry into and exit from host countries. A systematic review of AI in international business, currently under revision at *Management International Review*, anchors this agenda conceptually.
-
-Before my doctorate, I worked in Shanghai in market intelligence and international sales, most recently as country manager for the German consumer-goods company Dr. Wolff Group, where I led market development in China and the entry into Mongolia. I then taught international business management and business German at Shanghai International Studies University (Xianda College). This background shapes my research questions and my teaching, which connect international business theory with what managers actually decide.
-
-Research interests
+Research agenda
 ------
-- International business and international strategy
-- Artificial intelligence and firm internationalization
-- Top managers (CEOs) and strategic decision-making
-- Emerging-market multinationals, especially Chinese firms
+- **AI and internationalization.** How firms' AI orientation relates to the scope, speed and reversibility of their foreign expansion.
+- **Executives and international strategy.** How CEOs' international experience and technology orientation condition firms' international choices.
+- **Emerging-market multinationals under geopolitical pressure.** How Chinese firms enter and divest from host countries as investment screening tightens.
+
+Before my doctorate, I spent several years in industry in Shanghai, most recently as country manager for a German family-owned consumer-goods company, and taught at Shanghai International Studies University (Xianda College). More on my [experience]({{ '/experience/' | relative_url }}).
 
 News
 ------
