@@ -4,11 +4,6 @@ title: "Research"
 author_profile: true
 ---
 
-<figure class="page-banner">
-  <img src="{{ '/images/banner-research.jpg' | relative_url }}" alt="Zhengtian Xia presenting at a doctoral colloquium" width="1600" height="900" fetchpriority="high">
-  <figcaption>Presenting at the Joint Doctoral Colloquium, University of Stuttgart, July 2026</figcaption>
-</figure>
-
 <section class="research-map" aria-label="Research map">
   <p class="research-map__core">How does artificial intelligence shape the way firms internationalize?</p>
   <div class="research-map__grid">
