@@ -6,6 +6,11 @@ redirect_from:
 author_profile: true
 ---
 
+<figure class="page-banner">
+  <img src="{{ '/images/banner-presentations.jpg' | relative_url }}" alt="Zhengtian Xia giving an invited talk at AgentCon 2025, Berlin" width="1600" height="900" fetchpriority="high">
+  <figcaption>Invited talk at AgentCon 2025, CODE University of Applied Sciences, Berlin · Photo: AgentCon Berlin 2025</figcaption>
+</figure>
+
 Conference presentations and invited talks
 ------
 

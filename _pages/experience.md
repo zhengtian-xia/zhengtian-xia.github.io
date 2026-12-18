@@ -4,6 +4,11 @@ title: "Experience"
 author_profile: true
 ---
 
+<figure class="page-banner">
+  <img src="{{ '/images/banner-experience.jpg' | relative_url }}" alt="Aerial view of the ESCP Business School Berlin campus" width="1400" height="788" fetchpriority="high">
+  <figcaption>ESCP Business School, Berlin campus · Photo: ESCP Business School</figcaption>
+</figure>
+
 Academic positions
 ------
 
