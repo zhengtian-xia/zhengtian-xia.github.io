@@ -4,6 +4,35 @@ title: "Research"
 author_profile: true
 ---
 
+<figure class="page-banner">
+  <img src="{{ '/images/banner-research.jpg' | relative_url }}" alt="Zhengtian Xia presenting at a doctoral colloquium" width="1600" height="900" fetchpriority="high">
+  <figcaption>Presenting at the Joint Doctoral Colloquium, University of Stuttgart, July 2026</figcaption>
+</figure>
+
+<section class="research-map" aria-label="Research map">
+  <p class="research-map__core">How does artificial intelligence shape the way firms internationalize?</p>
+  <div class="research-map__grid">
+    <div class="research-map__node">
+      <span class="research-map__level">Field</span>
+      <span class="research-map__title">AI in international business</span>
+      <span class="research-map__desc">A systematic review and conceptual framework</span>
+      <span class="research-map__status">Revise and resubmit, <em>MIR</em></span>
+    </div>
+    <div class="research-map__node">
+      <span class="research-map__level">Firm and executive</span>
+      <span class="research-map__title">AI orientation and internationalization</span>
+      <span class="research-map__desc">Scope and speed of foreign expansion; the role of CEOs</span>
+      <span class="research-map__status">Job market paper</span>
+    </div>
+    <div class="research-map__node">
+      <span class="research-map__level">Host country</span>
+      <span class="research-map__title">AI, entry and divestment</span>
+      <span class="research-map__desc">Chinese firms abroad as investment screening tightens</span>
+      <span class="research-map__status">Work in progress</span>
+    </div>
+  </div>
+</section>
+
 Working papers
 ------
 
