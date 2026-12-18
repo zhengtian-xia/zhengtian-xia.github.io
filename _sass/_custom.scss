@@ -117,3 +117,49 @@ strong, b { font-weight: 600; }
   .home-hero { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
   .home-hero__photo { width: 220px; flex-basis: auto; }
 }
+
+/* Page banner photo with caption */
+.page-banner { margin: 0 0 2em; }
+.page-banner img {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: 16 / 9; max-height: 360px; object-fit: cover;
+  border-radius: 4px;
+}
+.page-banner figcaption {
+  margin-top: 0.5em; font-size: 0.78em;
+  color: var(--global-text-color-light);
+}
+
+/* Research map */
+.research-map {
+  margin: 0 0 2.4em; padding: 1.4em 1.4em 1.5em;
+  border: 1px solid var(--global-border-color); border-radius: 6px;
+}
+.research-map__core {
+  margin: 0 auto 1.3em !important; max-width: 34em; text-align: center;
+  font-family: "Source Serif 4", Georgia, serif; font-size: 1.15em !important; font-weight: 600;
+  position: relative; padding-bottom: 1.1em;
+}
+.research-map__core::after {
+  content: ""; position: absolute; left: 50%; bottom: 0; width: 2px; height: 0.8em;
+  background: var(--global-link-color);
+}
+.research-map__grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9em;
+  border-top: 2px solid var(--global-link-color); padding-top: 1em;
+}
+.research-map__node {
+  display: flex; flex-direction: column; gap: 0.35em;
+  padding: 0.9em 1em; border-radius: 4px;
+  background: color-mix(in srgb, var(--global-link-color) 6%, transparent);
+}
+.research-map__level {
+  font-size: 0.68em; text-transform: uppercase; letter-spacing: 0.14em;
+  font-weight: 600; color: var(--global-link-color);
+}
+.research-map__title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1em; line-height: 1.3; }
+.research-map__desc { font-size: 0.82em; line-height: 1.5; color: var(--global-text-color-light); }
+.research-map__status { margin-top: auto; padding-top: 0.3em; font-size: 0.74em; font-weight: 500; }
+@media (max-width: 760px) {
+  .research-map__grid { grid-template-columns: 1fr; }
+}
