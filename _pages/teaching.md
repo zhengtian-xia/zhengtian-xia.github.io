@@ -6,8 +6,8 @@ author_profile: true
 
 <div class="page-intro">
   <figure class="page-intro__photo">
-    <img src="{{ '/images/teaching-portrait.jpg' | relative_url }}" alt="Zhengtian Xia giving an invited talk at AgentCon 2025" width="800" height="1000">
-    <figcaption>Invited talk, AgentCon Berlin 2025 · Photo: AgentCon Berlin</figcaption>
+    <img src="{{ '/images/teaching-portrait.jpg' | relative_url }}" alt="Portrait of Zhengtian Xia at ESCP Business School, Berlin" width="800" height="1000">
+    <figcaption>ESCP Business School, Berlin · Photo: ESCP Business School</figcaption>
   </figure>
   <p class="page-intro__text">I teach international business as decision-making under uncertainty: why firms go abroad, how they enter foreign markets, and how they coordinate across borders. Students apply theory to company cases from German and Chinese firms, including two I co-authored, and learn to scrutinize data and AI-generated analysis before they decide. I have taught in English, German and Chinese from bachelor's to executive level, and I can teach international business, international management, strategic management and cross-cultural management.</p>
 </div>
